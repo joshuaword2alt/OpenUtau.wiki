@@ -21,7 +21,7 @@
 - [[WARP.exe|http://custom-made.seesaa.net/article/312530509.html]]
 - [[EFB-GT.exe|http://custom-made.seesaa.net/article/312529786.html]]
 - EFB-PB.exe
-- [[RUCE.exe|https://github.com/Rocaloid/RUCE]]
+- [[RUCE.exe| http://rocaloid.github.io/resources/binaries/RUCE-1.0.0-alpha2.zip]]
 
 ## Compatible with adjustments
 
