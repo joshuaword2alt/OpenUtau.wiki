@@ -21,7 +21,7 @@
 - [[WARP.exe|http://custom-made.seesaa.net/article/312530509.html]]
 - [[EFB-GT.exe|http://custom-made.seesaa.net/article/312529786.html]]
 - EFB-PB.exe
-- [[RUCE.exe|http://rocaloid.github.io/resources/binaries/RUCE-1.0.0-alpha2.zip]] (not compatible for utau and openutau)
+- [[RUCE.exe|http://rocaloid.github.io/resources/binaries/RUCE-1.0.0-alpha2.zip]] (Not compatible for Utau and OpenUtau)
 
 ## Compatible with adjustments
 
